@@ -26,4 +26,39 @@ abstract class Veiculo {
     // Método abstrato - Cada
     public abstract double calcularDiaria();
 
+    public String getMarca (){
+        return marca;
+    }
+    public String getModelo (){
+        return modelo;
+    }
+    public int getAno (){
+        return ano;
+    }
+    public String getplaca (){
+        return placa;
+    }
+    public double getPrecoBase () {
+        return precoBase;
+    }
+
+    public void setPrecoBase(double precoBase) {
+        if(precoBase < 0) {
+            System.out.println("O preço não pode ser negativo.");
+        }
+        this.precoBase = precoBase;
+    }
+    public String toString (){
+        return marca + "" + modelo + " (" + ano + ") ";
+    }
+    abstract class Carro extends Veiculo {
+        private int quantidadePortas;
+
+        public Carro (String marca, String modelo, int ano, String placa, double precoBase, int quantidadePortas){
+            super(marca, modelo, ano, placa, precoBase);
+            this.quantidadePortas = quantidadePortas;
+        }
+
+    }
+
 }
