@@ -23,7 +23,7 @@ abstract class Veiculo {
 
     }
 
-    // Método abstrato - Cada
+    // Método abstrato - Cada subtipo define o calculo
     public abstract double calcularDiaria();
 
     public String getMarca (){
@@ -48,17 +48,10 @@ abstract class Veiculo {
         }
         this.precoBase = precoBase;
     }
+
     public String toString (){
         return marca + "" + modelo + " (" + ano + ") ";
     }
-    abstract class Carro extends Veiculo {
-        private int quantidadePortas;
 
-        public Carro (String marca, String modelo, int ano, String placa, double precoBase, int quantidadePortas){
-            super(marca, modelo, ano, placa, precoBase);
-            this.quantidadePortas = quantidadePortas;
-        }
-
-    }
 
 }
