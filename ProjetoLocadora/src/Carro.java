@@ -20,7 +20,6 @@ public class Carro extends Veiculo {
         return getPrecoBase();
 }
     public String toString(){
-        //Mano, tu acessa usando o SUPER, porque ele acessa também MÉTODOS
         return super.toString() + " QUANTIDADE PORTA: " + quantidadePortas;
     }
 
