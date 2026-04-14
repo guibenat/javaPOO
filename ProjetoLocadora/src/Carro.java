@@ -6,6 +6,8 @@ public class Carro extends Veiculo {
         this.quantidadePortas = quantidadePortas;
     }
 
+
+
     public int getQuantidadePortas() {
         return quantidadePortas;
     }
