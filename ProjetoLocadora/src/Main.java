@@ -10,7 +10,11 @@ public class Main {
 
         Locadora locadora = new Locadora();
 
-        locadora.adicionarVeiculo();
+        locadora.adicionarVeiculo(carro1);
+
+        locadora.listarVeiculo();
+
+        int tamanho =
 
     }
 }
