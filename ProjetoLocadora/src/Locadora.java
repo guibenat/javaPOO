@@ -3,7 +3,6 @@ import java.util.List;
 
 public class Locadora {
     private List<Veiculo> frota;
-    Veiculo veiculo = new Carro();
 
     public Locadora() {
         this.frota = new ArrayList<>();
@@ -21,6 +20,10 @@ public class Locadora {
         }
     }
 
+    public List <Veiculo> getFrota() {
+        return frota;
+    }
+
     public void alugarVeiculo(String modelo){
         for(Veiculo v : frota){
             if (v.getModelo().equals(modelo)){
@@ -35,7 +38,10 @@ public class Locadora {
         double total = v.calcularDiaria() * dias;
 
         System.out.println("*Resumo do aluguel de veiculo*");
-        System.out.println("Veiculo: " + v.exibirDados);
+        System.out.println("Veiculo: " + v.toString());
+        System.out.println("Quantidade de dias" + dias);
+        System.out.println("Valor da diaria " + v.calcularDiaria());
+        System.out.println("Valor total do aluguel" + aluguelVeiculo());
 
         }
     }
